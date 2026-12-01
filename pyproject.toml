@@ -22,7 +22,7 @@ dev = [
     "pytest",
     "pytest-cov",
     "pytest-homeassistant-custom-component",
-    "ruff==0.17.2",
+    "ruff==0.17.6",
     "voluptuous-serialize",
 ]
 
